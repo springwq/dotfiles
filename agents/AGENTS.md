@@ -33,7 +33,8 @@ Codex、Claude Code、omp 共用此文件。标注"仅 xxx"的段落只在对应
 
 - 声称完成、已修复或测试通过前，先实际运行验证并给出结果。
 - 小而边界清晰的改动直接做，不需要设计审批、spec、worktree 或正式计划。
-- 实质性扩大任务范围或大量使用 subagent 前，先问我。
+- 实质性扩大任务范围前，先问我。
+- 请根据任务需要主动使用 subagent，可并行委派多个子任务，无需事先确认。
 - 写 UI 时：Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining. Keep helper text only where users would otherwise make a mistake (validation rules, destructive actions, empty states).
 
 ## Herdr Projects Coordinator

@@ -22,7 +22,6 @@ Codex、Claude Code、omp 共用此文件。标注“仅 xxx”的规则只适�
 - 保留用户已有改动，只提交本次任务产生的变更。实现完成并验证后，自动提交、推送功能分支并创建或更新 PR，无需另行确认。
 - 禁止直接推送到远端 `main` 或 `master`，所有改动通过功能分支和 PR 合入。未经明确授权，不合并 PR、不部署生产环境、不强制推送。
 - 写 commit message 前加载并遵守 `~/.agents/skills/co-authored-by/SKILL.md`，提交后用 `git log -1 --format=%B` 核对。
-- 创建或更新 PR 描述或评论时，默认只写 Summary。除非明确要求，不加 `Test Plan` 或 `Tests` 段落。
 - 分支命名：`<type>/<description>`，type 取 `feat` / `fix` / `hotfix` / `chore` / `docs` / `refactor` / `test` / `release`；描述全小写、连字符分词，50 字符内；有 issue 编号就放在描述开头（`feat/123-add-login`）。绝不用 `claude/` 或其他工具名做前缀。
 - PR 标题：`<type>(<scope>): <祈使句描述>`，scope 可省略；祈使语气（`Add` 不是 `Added`），72 字符内，不以句号结尾；issue 编号写在正文，不放标题。
 - 分支已有打开的 PR 时不要改分支名（GitHub 会关闭该 PR）。
